@@ -2365,5 +2365,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=Unit01&backgroundColor=c0aede",
     "last_updated": 1795981422246
+  },
+  {
+    "username": "Armando Patiño",
+    "xp": 1660,
+    "level": 11,
+    "title": "Veteran",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Avery",
+    "last_updated": 1795988580218
   }
 ]
